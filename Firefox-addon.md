@@ -7,4 +7,6 @@
 * [How to get selected text using the Firefox Add-On SDK? - Stack Overflow](http://stackoverflow.com/questions/8621044/how-to-get-selected-text-using-the-firefox-add-on-sdk)
 * [Tutorials - Mozilla | MDN](https://developer.mozilla.org/en-US/Add-ons/SDK/Tutorials#create-user-interfaces)
 * [jpm - Mozilla | MDN](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm#Installation)
+* [javascript - What is the easiest way to develop Firefox extension? - Stack Overflow](http://stackoverflow.com/questions/20409349/what-is-the-easiest-way-to-develop-firefox-extension)
+* [if elseif else - Javascript-форум](http://javascript.ru/forum/jquery/9549-if-elseif-else.html)
 
