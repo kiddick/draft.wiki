@@ -1,30 +1,30 @@
-[1 - Setting up a static site, hello world](WfpFUmV1d0w)]
-[2 - Creating a login page](bLA6eBGN-_0)]
-[3 - User Authentication](BnBjhmspw4c)]
-[4 - Template Inheritance](hNzruwVPtCE)]
-[5 - Databases](_vrAjAHhUsA)]
-[6 - List Comprehensions](WqmqNC8Teeo)]
-[7 - Unit Tests](1aHNs1aEATg)]
-[9 - SQLAlchemy](kuyrL6krkwA)]
-[8 - Deploying to Heroku](L9uD74nHvFY)]
-[10 - Configuration](4Eww3wVZK2I)]
-[11 - Secret Key](tqu9y4iqKVI)]
-[12 - Heroku Configuration Settings](Y-ONxFkAUJc)]
-[13 - Heroku PostgreSQL Setup](FD0p-opdyoE)]
-[14 - Local PostgreSQL Setup](Up3p20rgWCw)]
-[15 - Managing Database Migrations with Flask-Migrate](YJibNSI-iaE)]
-[16 - Database Downgrades with Flask-Migrate/Alembic](5UT1binVuYc)]
-[17 - Virtualenvwrapper](thHNYVrY0lU)]
-[18 - Password Hashing](LTJH5Mdgn4w)]
-[19 - Blueprints](AeI_rBeZmwg)]
-[20 - Blueprints Redux](TwNp1UagE9U)]
-[21 - User Authentication](_pzMDIi5BuI)]
-[22 - Unit Testing with Flask-Testing](WDh_VQ41kYI)]
-[23 - Managing Sessions with Flask-Login](rJGMOOSnHL0)]
-[24 - Testing User Login and Logout](v0fp1O7zCUY)]
-[25 - User Registration (functionality and unit tests)](kt4PEa5tsVw)]
-[26 - Finalize Messaging System](WnT188ePHg4)]
-[27 - Test Coverage with coverage.py](7Aqcn0-uAr0)]
-[28 - Flask Testing!](YO2k80aDJj8)]
-[29 - Flask Testing (increase test coverage)](ASNNTb6o3pU)]
-[30 - Continuous Integration](qAe6v_6SMA8)]
+[1 - Setting up a static site, hello world](WfpFUmV1d0w)
+[2 - Creating a login page](bLA6eBGN-_0)
+[3 - User Authentication](BnBjhmspw4c)
+[4 - Template Inheritance](hNzruwVPtCE)
+[5 - Databases](_vrAjAHhUsA)
+[6 - List Comprehensions](WqmqNC8Teeo)
+[7 - Unit Tests](1aHNs1aEATg)
+[9 - SQLAlchemy](kuyrL6krkwA)
+[8 - Deploying to Heroku](L9uD74nHvFY)
+[10 - Configuration](4Eww3wVZK2I)
+[11 - Secret Key](tqu9y4iqKVI)
+[12 - Heroku Configuration Settings](Y-ONxFkAUJc)
+[13 - Heroku PostgreSQL Setup](FD0p-opdyoE)
+[14 - Local PostgreSQL Setup](Up3p20rgWCw)
+[15 - Managing Database Migrations with Flask-Migrate](YJibNSI-iaE)
+[16 - Database Downgrades with Flask-Migrate/Alembic](5UT1binVuYc)
+[17 - Virtualenvwrapper](thHNYVrY0lU)
+[18 - Password Hashing](LTJH5Mdgn4w)
+[19 - Blueprints](AeI_rBeZmwg)
+[20 - Blueprints Redux](TwNp1UagE9U)
+[21 - User Authentication](_pzMDIi5BuI)
+[22 - Unit Testing with Flask-Testing](WDh_VQ41kYI)
+[23 - Managing Sessions with Flask-Login](rJGMOOSnHL0)
+[24 - Testing User Login and Logout](v0fp1O7zCUY)
+[25 - User Registration (functionality and unit tests)](kt4PEa5tsVw)
+[26 - Finalize Messaging System](WnT188ePHg4)
+[27 - Test Coverage with coverage.py](7Aqcn0-uAr0)
+[28 - Flask Testing!](YO2k80aDJj8)
+[29 - Flask Testing (increase test coverage)](ASNNTb6o3pU)
+[30 - Continuous Integration](qAe6v_6SMA8)
