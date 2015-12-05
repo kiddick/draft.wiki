@@ -1,3 +1,5 @@
+[Discover Flask - http://discoverflask.com - YouTube](https://www.youtube.com/playlist?list=PLLjmbh6XPGK4ISY747FUHXEl9lBxre4mM)
+
 * [1 - Setting up a static site, hello world](https://www.youtube.com/watch?v=WfpFUmV1d0w)
 * [2 - Creating a login page](https://www.youtube.com/watch?v=bLA6eBGN-_0)
 * [3 - User Authentication](https://www.youtube.com/watch?v=BnBjhmspw4c)
