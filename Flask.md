@@ -27,4 +27,4 @@
 * [27 - Test Coverage with coverage.py](https://www.youtube.com/watch?v=7Aqcn0-uAr0)
 * [28 - Flask Testing!](https://www.youtube.com/watch?v=YO2k80aDJj8)
 * [29 - Flask Testing (increase test coverage)](https://www.youtube.com/watch?v=ASNNTb6o3pU)
-* [30 - Continuou
+* [30 - Continuous Integration](https://www.youtube.com/watch?v=qAe6v_6SMA8)
