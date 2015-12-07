@@ -21,3 +21,4 @@ Wiki draft.
 * [humiaozuzu/awesome-flask](https://github.com/humiaozuzu/awesome-flask)
 * [linux - How to mount a VirtualBox shared folder? - Server Fault](http://serverfault.com/questions/674974/how-to-mount-a-virtualbox-shared-folder)
 * [Blog | Armin Ronacher's Thoughts and Writings](http://lucumr.pocoo.org/)
+* [What is "origin" in Git? - Stack Overflow](http://stackoverflow.com/questions/9529497/what-is-origin-in-git)
