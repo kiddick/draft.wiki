@@ -27,14 +27,6 @@ Create branch:
 
 ```git branch clean_up```
 
-Delete branch:
-
-```git branch -d clean_up```
-
-What if you have been working on a feature branch and you decide you really don't want this feature anymore? You might decide to delete the branch since you're scrapping the idea. You'll notice that git branch -d bad_feature doesn't work. This is because -d won't let you delete something that hasn't been merged.
-
-You can either add the --force (-f) option or use -D which combines -d -f together into one command.
-
 Switch branch:
 
 ```git checkout clean_up```
@@ -46,3 +38,11 @@ If you happen to delete a file without using 'git rm' you'll find that you still
 [Using pull requests - User Documentation](https://help.github.com/articles/using-pull-requests/)
 
 [Git - git-merge Documentation](http://git-scm.com/docs/git-merge#_how_conflicts_are_presented)
+
+Delete branch:
+
+```git branch -d clean_up```
+
+What if you have been working on a feature branch and you decide you really don't want this feature anymore? You might decide to delete the branch since you're scrapping the idea. You'll notice that git branch -d bad_feature doesn't work. This is because -d won't let you delete something that hasn't been merged.
+
+You can either add the --force (-f) option or use -D which combines -d -f together into one command.
