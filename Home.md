@@ -15,3 +15,4 @@ Wiki draft.
 * [Create, read, update and delete - Wikipedia, the free encyclopedia](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)
 * [CRUD ](https://gun.io/blog/learn-sql/)
 * [Jupyter Notebook Viewer](http://nbviewer.ipython.org/github/Prooffreader/Misc_ipynb/blob/master/top_10_python_idioms.ipynb)
+* [Linux: HowTo See Directory Tree Structure](http://www.cyberciti.biz/faq/linux-show-directory-structure-command-line/)
