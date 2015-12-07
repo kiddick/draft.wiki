@@ -22,3 +22,7 @@ You can unstage files by using the git reset command. Go ahead and remove octofa
 [15. Отмена проиндексированных изменений (перед коммитом)](http://githowto.com/ru/undoing_staged_changes?ref=driverlayer.com%2Fweb)
 
 ```git checkout -- octocat.txt```
+
+Create branch:
+
+```git branch clean_up```
