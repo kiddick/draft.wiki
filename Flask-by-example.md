@@ -10,4 +10,5 @@
 ├── README.md
 └── requirements.txt
 ```
-
+* [https://wordcountsx-stage.herokuapp.com/](https://wordcountsx-stage.herokuapp.com/)
+* [https://wordcountsx-pro.herokuapp.com/](https://wordcountsx-pro.herokuapp.com/)
