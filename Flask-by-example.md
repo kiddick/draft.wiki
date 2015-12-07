@@ -12,3 +12,5 @@
 ```
 * [https://wordcountsx-stage.herokuapp.com/](https://wordcountsx-stage.herokuapp.com/)
 * [https://wordcountsx-pro.herokuapp.com/](https://wordcountsx-pro.herokuapp.com/)
+
+Difference between .bashrc and .bashrc_profile (?)
