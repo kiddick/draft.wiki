@@ -5,3 +5,5 @@ Wiki draft.
 * [python iterator through tree with list of children - Stack Overflow](http://stackoverflow.com/questions/6914803/python-iterator-through-tree-with-list-of-children)
 * [regex - In Python, how do I split a string and keep the separators? - Stack Overflow](http://stackoverflow.com/questions/2136556/in-python-how-do-i-split-a-string-and-keep-the-separators)
 * [git - How is a tag different from a branch? Which should I use, here? - Stack Overflow](http://stackoverflow.com/questions/1457103/how-is-a-tag-different-from-a-branch-which-should-i-use-here)
+
+* [20.5. urllib — Open arbitrary resources by URL — Python 2.7.11 documentation](https://docs.python.org/2/library/urllib.html#urllib.urlencode)
