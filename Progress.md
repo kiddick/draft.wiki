@@ -1,1 +1,1 @@
-[heroku run python app.py --app wordcounts-stage](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/) :heavy_check_mark: 
+[Part One: Setup a local development environment and then deploy both a staging environment and a production environment on Heroku.](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/) :heavy_check_mark: 
