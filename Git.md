@@ -5,3 +5,4 @@ The name of our remote is origin and the default local branch name is master. Th
 When you start to get the hang of git you can do some really cool things with hooks when you push.
 
 For example, you can upload directly to a webserver whenever you push to your master remote instead of having to upload your site with an ftp client. Check out Customizing Git - Git Hooks for more information.
+[Git - Git Hooks](http://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks)
