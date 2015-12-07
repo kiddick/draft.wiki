@@ -24,3 +24,5 @@ yum install postgresql94-server postgresql94-contrib
 systemctl enable postgresql-9.4.service
 systemctl start postgresql-9.4.service
 ```
+
+[if you are on Ubuntu/Debian.](http://stackoverflow.com/questions/5420789/how-to-install-psycopg2-with-pip-on-python)
