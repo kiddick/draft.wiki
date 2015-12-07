@@ -7,3 +7,8 @@ When you start to get the hang of git you can do some really cool things with ho
 For example, you can upload directly to a webserver whenever you push to your master remote instead of having to upload your site with an ftp client. Check out Customizing Git - Git Hooks for more information.
 
 [Git - Git Hooks](http://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks)
+
+The HEAD is a pointer that holds your position within all your different commits. By default HEAD points to your most recent commit, so it can be used as a quick way to reference that commit without having to look up the SHA.
+We want the diff of our most recent commit, which we can refer to using the HEAD pointer.
+
+git diff HEAD
