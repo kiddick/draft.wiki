@@ -19,3 +19,4 @@ Wiki draft.
 * [exercism.io](http://exercism.io/)
 * [mjhea0/python-devtest](https://github.com/mjhea0/python-devtest)
 * [humiaozuzu/awesome-flask](https://github.com/humiaozuzu/awesome-flask)
+* [linux - How to mount a VirtualBox shared folder? - Server Fault](http://serverfault.com/questions/674974/how-to-mount-a-virtualbox-shared-folder)
