@@ -14,3 +14,6 @@
 * [https://wordcountsx-pro.herokuapp.com/](https://wordcountsx-pro.herokuapp.com/)
 
 Difference between .bashrc and .bashrc_profile (?)
+
+* [yum install postgresql-server
+](http://www.postgresql.org/download/linux/redhat/)
