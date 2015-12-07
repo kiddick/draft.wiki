@@ -36,3 +36,5 @@ If you happen to delete a file without using 'git rm' you'll find that you still
 ```git commit -am "Delete stuff"```
 
 [Using pull requests - User Documentation](https://help.github.com/articles/using-pull-requests/)
+
+[Git - git-merge Documentation](http://git-scm.com/docs/git-merge#_how_conflicts_are_presented)
