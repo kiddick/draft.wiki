@@ -1,5 +1,5 @@
 [Discover Flask - http://discoverflask.com - YouTube](https://www.youtube.com/playlist?list=PLLjmbh6XPGK4ISY747FUHXEl9lBxre4mM)
-
+<br>
 [realpython/discover-flask](https://github.com/realpython/discover-flask)
 
 * [1 - Setting up a static site, hello world](https://www.youtube.com/watch?v=WfpFUmV1d0w)
