@@ -30,3 +30,7 @@ Create branch:
 Switch branch:
 
 ```git checkout clean_up```
+
+If you happen to delete a file without using 'git rm' you'll find that you still have to 'git rm' the deleted files from the working tree. You can save this step by using the '-a' option on 'git commit', which auto removes deleted files with the commit.
+
+```git commit -am "Delete stuff"```
