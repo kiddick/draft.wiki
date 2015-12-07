@@ -16,3 +16,4 @@ Wiki draft.
 * [CRUD ](https://gun.io/blog/learn-sql/)
 * [Jupyter Notebook Viewer](http://nbviewer.ipython.org/github/Prooffreader/Misc_ipynb/blob/master/top_10_python_idioms.ipynb)
 * [Linux: HowTo See Directory Tree Structure](http://www.cyberciti.biz/faq/linux-show-directory-structure-command-line/)
+* [exercism.io](http://exercism.io/)
