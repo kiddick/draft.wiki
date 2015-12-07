@@ -18,3 +18,4 @@ Wiki draft.
 * [Linux: HowTo See Directory Tree Structure](http://www.cyberciti.biz/faq/linux-show-directory-structure-command-line/)
 * [exercism.io](http://exercism.io/)
 * [mjhea0/python-devtest](https://github.com/mjhea0/python-devtest)
+* [humiaozuzu/awesome-flask](https://github.com/humiaozuzu/awesome-flask)
