@@ -11,4 +11,10 @@ For example, you can upload directly to a webserver whenever you push to your ma
 The HEAD is a pointer that holds your position within all your different commits. By default HEAD points to your most recent commit, so it can be used as a quick way to reference that commit without having to look up the SHA.
 We want the diff of our most recent commit, which we can refer to using the HEAD pointer.
 
-```git diff HEAD````
+```git diff HEAD```
+
+```git add octofamily/octodog.txt```
+
+You can unstage files by using the git reset command. Go ahead and remove octofamily/octodog.txt.
+
+```git reset octofamily/octodog.txt```
