@@ -18,3 +18,5 @@ We want the diff of our most recent commit, which we can refer to using the HEAD
 You can unstage files by using the git reset command. Go ahead and remove octofamily/octodog.txt.
 
 ```git reset octofamily/octodog.txt```
+
+[15. Отмена проиндексированных изменений (перед коммитом)](http://githowto.com/ru/undoing_staged_changes?ref=driverlayer.com%2Fweb)
