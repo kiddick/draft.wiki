@@ -11,3 +11,4 @@ Wiki draft.
 * [ytapi/ytapi.py](https://github.com/z0rr0/ytapi/blob/python2/ytapi.py)
 * [Basic Git Commands - Michael Herman](http://mherman.org/blog/2013/10/11/basic-git-commands/#.VmVnyL-7jeE)
 * [Create, read, update and delete - Wikipedia, the free encyclopedia](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)
+* [CRUD ](https://gun.io/blog/learn-sql/)
