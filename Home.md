@@ -7,3 +7,5 @@ Wiki draft.
 * [git - How is a tag different from a branch? Which should I use, here? - Stack Overflow](http://stackoverflow.com/questions/1457103/how-is-a-tag-different-from-a-branch-which-should-i-use-here)
 <hr>
 * [20.5. urllib — Open arbitrary resources by URL — Python 2.7.11 documentation](https://docs.python.org/2/library/urllib.html#urllib.urlencode)
+* [Спеллер — Класс Speller — Технологии Яндекса](https://tech.yandex.ru/speller/doc/dg/reference/speller-js-docpage/)
+* [ytapi/ytapi.py](https://github.com/z0rr0/ytapi/blob/python2/ytapi.py)
