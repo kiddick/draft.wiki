@@ -26,3 +26,7 @@ You can unstage files by using the git reset command. Go ahead and remove octofa
 Create branch:
 
 ```git branch clean_up```
+
+Switch branch:
+
+```git checkout clean_up```
