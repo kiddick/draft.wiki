@@ -17,3 +17,10 @@ Difference between .bashrc and .bashrc_profile (?)
 
 * [yum install postgresql-server
 ](http://www.postgresql.org/download/linux/redhat/)
+
+```
+yum install postgresql94-server postgresql94-contrib
+/usr/pgsql-9.4/bin/postgresql94-setup initdb
+systemctl enable postgresql-9.4.service
+systemctl start postgresql-9.4.service
+```
