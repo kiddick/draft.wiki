@@ -9,3 +9,4 @@ Wiki draft.
 * [20.5. urllib — Open arbitrary resources by URL — Python 2.7.11 documentation](https://docs.python.org/2/library/urllib.html#urllib.urlencode)
 * [Спеллер — Класс Speller — Технологии Яндекса](https://tech.yandex.ru/speller/doc/dg/reference/speller-js-docpage/)
 * [ytapi/ytapi.py](https://github.com/z0rr0/ytapi/blob/python2/ytapi.py)
+* [Basic Git Commands - Michael Herman](http://mherman.org/blog/2013/10/11/basic-git-commands/#.VmVnyL-7jeE)
