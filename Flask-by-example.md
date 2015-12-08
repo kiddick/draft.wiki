@@ -35,3 +35,5 @@ systemctl start postgresql-9.4.service
 
 ```sudo -u postgres createuser owning_user```
 * [connection - PostgreSQL error: Fatal: role "username" does not exist - Stack Overflow](http://stackoverflow.com/questions/11919391/postgresql-error-fatal-role-username-does-not-exist/18708583#18708583)
+
+```sudo -u postgres createdb -O username dbname```
