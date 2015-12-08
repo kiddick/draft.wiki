@@ -25,8 +25,8 @@ systemctl enable postgresql-9.4.service
 systemctl start postgresql-9.4.service
 ```
 
-[if you are on Ubuntu/Debian.](http://stackoverflow.com/questions/5420789/how-to-install-psycopg2-with-pip-on-python)
+* [if you are on Ubuntu/Debian.](http://stackoverflow.com/questions/5420789/how-to-install-psycopg2-with-pip-on-python)
 
 ```sudo -u postgres psql```
 
-[sudo -u postgres psql postgres](http://serverfault.com/questions/110154/whats-the-default-superuser-username-password-for-postgres-after-a-new-install)
+* [sudo -u postgres psql postgres](http://serverfault.com/questions/110154/whats-the-default-superuser-username-password-for-postgres-after-a-new-install)
