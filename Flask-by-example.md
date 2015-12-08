@@ -43,4 +43,5 @@ systemctl start postgresql-9.4.service
 ```SHOW hba_file;```
 
 <hr>
-[ctl start -D /var/lib/pgsql/data/](http://eyalgo.com/2014/03/15/postgresql-on-fedora/)
+[PostgreSQL on Fedora](http://eyalgo.com/2014/03/15/postgresql-on-fedora/)
+```pg_ctl start -D /var/lib/pgsql/data/```
