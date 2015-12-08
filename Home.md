@@ -24,3 +24,5 @@ Wiki draft.
 * [What is "origin" in Git? - Stack Overflow](http://stackoverflow.com/questions/9529497/what-is-origin-in-git)
 * [Flask by Example - Project Setup - Real Python](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/)
 * GUI OPENSSH [unset SSH_ASKPASS](https://airtoncs.wordpress.com/2013/11/22/how-to-disable-gnome-ssh-askpass-in-centos/)
+<hr>
+* [def namedtuple](https://hg.python.org/cpython/file/3.5/Lib/collections/__init__.py#l304)
