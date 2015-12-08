@@ -39,3 +39,5 @@ systemctl start postgresql-9.4.service
 ```sudo -u postgres createdb -O username dbname```
 
 * [chmod og+X /home /home/user](http://dba.stackexchange.com/questions/54242/cannot-start-psql-with-user-postgres-could-not-change-directory-to-home-user)
+
+``` SHOW hba_file;```
