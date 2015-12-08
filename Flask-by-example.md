@@ -46,3 +46,13 @@ systemctl start postgresql-9.4.service
 [PostgreSQL on Fedora](http://eyalgo.com/2014/03/15/postgresql-on-fedora/)
 
 ```pg_ctl start -D /var/lib/pgsql/data/```
+
+1. Install according off doc
+2. Init after installation
+3. Add magic ```pg_ctl`
+4. Change auth to md5
+5. restart
+
+[Postgre](https://fedoraproject.org/wiki/PostgreSQL)
+
+```sudo systemctl (re)start postgresql```
