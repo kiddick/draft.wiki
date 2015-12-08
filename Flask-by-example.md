@@ -30,3 +30,5 @@ systemctl start postgresql-9.4.service
 ```sudo -u postgres psql```
 
 * [sudo -u postgres psql postgres](http://serverfault.com/questions/110154/whats-the-default-superuser-username-password-for-postgres-after-a-new-install)
+
+* [python - How to pip install packages according to requirements.txt from a local directory? - Stack Overflow](http://stackoverflow.com/questions/7225900/how-to-pip-install-packages-according-to-requirements-txt-from-a-local-directory)
