@@ -30,3 +30,4 @@ Wiki draft.
 <hr>
 * [Machine Learning For Complete Beginners - Python For Engineers](http://pythonforengineers.com/machine-learning-for-complete-beginners/)
 * [Learn X in Y Minutes: Scenic Programming Language Tours](https://learnxinyminutes.com/)
+* [10 Frequently asked SQL Query Interview Questions | Java67](http://java67.blogspot.ru/2013/04/10-frequently-asked-sql-query-interview-questions-answers-database.html)
