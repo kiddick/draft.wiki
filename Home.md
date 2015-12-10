@@ -29,3 +29,4 @@ Wiki draft.
 
 <hr>
 * [Machine Learning For Complete Beginners - Python For Engineers](http://pythonforengineers.com/machine-learning-for-complete-beginners/)
+* [Learn X in Y Minutes: Scenic Programming Language Tours](https://learnxinyminutes.com/)
