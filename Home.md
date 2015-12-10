@@ -26,3 +26,6 @@ Wiki draft.
 * GUI OPENSSH [unset SSH_ASKPASS](https://airtoncs.wordpress.com/2013/11/22/how-to-disable-gnome-ssh-askpass-in-centos/)
 <hr>
 * [def namedtuple](https://hg.python.org/cpython/file/3.5/Lib/collections/__init__.py#l304)
+
+<hr>
+[Machine Learning For Complete Beginners - Python For Engineers](http://pythonforengineers.com/machine-learning-for-complete-beginners/)
