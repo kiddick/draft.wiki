@@ -12,3 +12,8 @@ To reload current shell:
 ```
 source ~/.bashrc
 ```
+
+Remove virtualenv:
+```
+rmvirtualenv ENVNAME
+```
