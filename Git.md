@@ -49,11 +49,13 @@ You can either add the --force (-f) option or use -D which combines -d -f togeth
 
 [Code School - Git Real](http://gitreal.codeschool.com/levels/1)
 
-`Run`
+```
+Run
 
-  `git config --global user.email "you@example.com"`
-  `git config --global user.name "Your Name"`
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
 
-`to set your account's default identity.`
-`Omit --global to set the identity only in this repository.`
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+```
 
