@@ -24,3 +24,8 @@ Exit from virtualenv:
 ```
 deactivate
 ```
+
+Postactivate. Automate some actions, add environment variables.
+```
+vi $VIRTUAL_ENV/bin/postactivate
+````
