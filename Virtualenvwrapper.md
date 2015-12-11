@@ -17,3 +17,8 @@ Remove virtualenv:
 ```
 rmvirtualenv ENVNAME
 ```
+
+Exit from virtualenv:
+```
+deactivate
+```
