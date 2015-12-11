@@ -48,3 +48,12 @@ What if you have been working on a feature branch and you decide you really don'
 You can either add the --force (-f) option or use -D which combines -d -f together into one command.
 
 [Code School - Git Real](http://gitreal.codeschool.com/levels/1)
+
+`Run`
+
+  `git config --global user.email "you@example.com"`
+  `git config --global user.name "Your Name"`
+
+`to set your account's default identity.`
+`Omit --global to set the identity only in this repository.`
+
