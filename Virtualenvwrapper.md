@@ -29,3 +29,5 @@ Postactivate. Automate some actions, add environment variables.
 ```
 vi $VIRTUAL_ENV/bin/postactivate
 ```
+
+[apt - Where is virtualenvwrapper.sh? - Ask Ubuntu](http://askubuntu.com/questions/251378/where-is-virtualenvwrapper-sh)
