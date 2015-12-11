@@ -7,3 +7,8 @@ Add to ```.bashrc```
 export WORKON_HOME=$HOME/.virtualenvs
 source /usr/local/bin/virtualenvwrapper.sh
 ```
+
+To reload current shell:
+```
+source ~/.bashrc
+```
