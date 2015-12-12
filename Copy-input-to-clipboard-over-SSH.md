@@ -30,3 +30,15 @@ function onexit { pkill -f xclip; }; trap onexit EXIT
 ```
 
 [linux - Actions before logout from ssh session - Super User](http://superuser.com/questions/1012596/actions-before-logout-from-ssh-session)
+
+> "cat file | xclip" only copy the content to the 'X' clipboard, if you want to paste somewhere else other than a 'X' application, try this one: "cat file | xclip -selection clipboard"
+
+[cat file | xclip -selection clipboard](http://stackoverflow.com/questions/5130968/how-can-i-copy-the-output-of-a-command-directly-into-my-clipboard#comment5756225_5130969)
+
+Solution:
+
+```
+alias cclip='xclip -selection clipboard'
+```
+
+[linux - How can I copy the output of a command directly into my clipboard? - Stack Overflow](http://stackoverflow.com/questions/5130968/how-can-i-copy-the-output-of-a-command-directly-into-my-clipboard/28731809#28731809)
