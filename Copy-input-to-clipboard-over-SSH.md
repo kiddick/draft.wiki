@@ -21,3 +21,12 @@ But some issues with exiting from `ssh` due to design of `xclip`:
 > This behavior is a design-conditional of X11, since there "is no X selection buffer. The selection mechanism in X11 is an interclient communication mediated by the X server each time any program wishes to know the selection contents [...]. In order to implement modification of the selection(s) (in input, keep and exchange modes) [these programs detach] from the terminal, spawning a child process to supply the new selection(s) on demand. This child exits immediately when any other program takes over the selection(s)" -- from the xsel man-page`
 
 [githooks - Git pre-push hook hangs after piping to xclip - Stack Overflow](http://stackoverflow.com/questions/31855090/git-pre-push-hook-hangs-after-piping-to-xclip)
+
+Solution:
+manually stop `xclip` before logout.
+
+```
+function onexit { pkill -f xclip; }; trap onexit EXIT
+```
+
+[linux - Actions before logout from ssh session - Super User](http://superuser.com/questions/1012596/actions-before-logout-from-ssh-session)
