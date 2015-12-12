@@ -42,3 +42,5 @@ alias cclip='xclip -selection clipboard'
 ```
 
 [linux - How can I copy the output of a command directly into my clipboard? - Stack Overflow](http://stackoverflow.com/questions/5130968/how-can-i-copy-the-output-of-a-command-directly-into-my-clipboard/28731809#28731809)
+
+* [command line - How to target multiple selections with xclip - Unix & Linux Stack Exchange](http://unix.stackexchange.com/questions/69111/how-to-target-multiple-selections-with-xclip)
