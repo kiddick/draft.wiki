@@ -39,3 +39,4 @@ Wiki draft.
 <hr>
 * [Python Programming Tutorials](https://pythonprogramming.net/dashboard/#tab_webdev)
 * [CodeCombat - Learn how to code by playing a game](http://codecombat.com/)
+* [Waffle.io · Work Better on GitHub Issues](https://waffle.io/)
