@@ -31,3 +31,8 @@ vi $VIRTUAL_ENV/bin/postactivate
 ```
 
 [apt - Where is virtualenvwrapper.sh? - Ask Ubuntu](http://askubuntu.com/questions/251378/where-is-virtualenvwrapper-sh)
+
+Windows virtualenv installation (avoid issues with sys.prefix):
+```
+virtualenv --python=C:\Python27\python.exe wundlevv
+```
