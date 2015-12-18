@@ -59,3 +59,4 @@ to set your account's default identity.
 Omit --global to set the identity only in this repository.
 ```
 
+[How to `git clone` including submodules? - Stack Overflow](http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
