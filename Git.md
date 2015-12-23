@@ -60,3 +60,6 @@ Omit --global to set the identity only in this repository.
 ```
 
 [How to `git clone` including submodules? - Stack Overflow](http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
+
+
+[git push with submodules](http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules/8084186#8084186)
