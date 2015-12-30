@@ -40,3 +40,6 @@ Wiki draft.
 * [Python Programming Tutorials](https://pythonprogramming.net/dashboard/#tab_webdev)
 * [CodeCombat - Learn how to code by playing a game](http://codecombat.com/)
 * [Waffle.io · Work Better on GitHub Issues](https://waffle.io/)
+
+<hr>
+* [Mathjax inline mode not rendering ](http://tex.stackexchange.com/questions/27633/mathjax-inline-mode-not-rendering)
