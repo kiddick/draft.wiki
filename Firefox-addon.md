@@ -10,3 +10,7 @@
 * [javascript - What is the easiest way to develop Firefox extension? - Stack Overflow](http://stackoverflow.com/questions/20409349/what-is-the-easiest-way-to-develop-firefox-extension)
 * [if elseif else - Javascript-форум](http://javascript.ru/forum/jquery/9549-if-elseif-else.html)
 
+sign addon
+
+jpm sign --api-key=key --api-secret=secret --xpi @name
+[jpm sign](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm#jpm_sign)
