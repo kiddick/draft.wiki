@@ -13,4 +13,5 @@
 sign addon
 
 jpm sign --api-key=key --api-secret=secret --xpi @name
+
 [jpm sign](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm#jpm_sign)
