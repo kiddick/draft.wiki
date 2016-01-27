@@ -65,3 +65,7 @@ Omit --global to set the identity only in this repository.
 
 
 [git - Easy way pull latest of all submodules - Stack Overflow](http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules/1032653#1032653)
+
+```
+git submodule foreach git pull origin master
+```
