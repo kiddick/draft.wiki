@@ -47,6 +47,8 @@ What if you have been working on a feature branch and you decide you really don'
 
 You can either add the --force (-f) option or use -D which combines -d -f together into one command.
 
+[git - Easy way pull latest of all submodules - Stack Overflow](http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules/1032653#1032653)
+
 [Code School - Git Real](http://gitreal.codeschool.com/levels/1)
 
 ```
