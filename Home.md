@@ -45,10 +45,5 @@ Wiki draft.
 * [Mathjax inline mode not rendering ](http://tex.stackexchange.com/questions/27633/mathjax-inline-mode-not-rendering)
 
 <hr>
-- [x]
-- [ ]
-
-- [x] 100% Open source
-- [x] Compatible with Textmate color schemes (which is what ST is using)
-- [x] Compatible with Textmate syntax definitions (which again is what ST is using)
-- [ ] Compatible with Textmate snippets
+- [x] test
+- [ ] test2
