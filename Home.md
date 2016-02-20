@@ -47,3 +47,8 @@ Wiki draft.
 <hr>
 - [x]
 - [ ]
+
+- [x] 100% Open source
+- [x] Compatible with Textmate color schemes (which is what ST is using)
+- [x] Compatible with Textmate syntax definitions (which again is what ST is using)
+- [ ] Compatible with Textmate snippets
