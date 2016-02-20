@@ -43,3 +43,7 @@ Wiki draft.
 
 <hr>
 * [Mathjax inline mode not rendering ](http://tex.stackexchange.com/questions/27633/mathjax-inline-mode-not-rendering)
+
+<hr>
+- [x]
+- [ ]
