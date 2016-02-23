@@ -47,3 +47,6 @@ Wiki draft.
 <hr>
 - [x] test
 - [ ] test2
+
+<hr>
+[Make bash's tab-completion case-insensitive - Super User](http://superuser.com/questions/271530/make-bashs-tab-completion-case-insensitive)
