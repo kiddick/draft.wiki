@@ -50,3 +50,6 @@ Wiki draft.
 
 <hr>
 [Make bash's tab-completion case-insensitive - Super User](http://superuser.com/questions/271530/make-bashs-tab-completion-case-insensitive)
+
+<hr>
+[How to reliably open a file in the same directory as a Python script - Stack Overflow](http://stackoverflow.com/questions/4060221/how-to-reliably-open-a-file-in-the-same-directory-as-a-python-script)
