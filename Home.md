@@ -53,3 +53,12 @@ Wiki draft.
 
 <hr>
 [How to reliably open a file in the same directory as a Python script - Stack Overflow](http://stackoverflow.com/questions/4060221/how-to-reliably-open-a-file-in-the-same-directory-as-a-python-script)
+
+<hr>
+run unittests
+
+```
+python -m unittest discover <test_directory>
+# or
+python -m unittest discover -s <directory> -p '*_test.py'
+```
