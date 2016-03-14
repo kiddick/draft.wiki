@@ -66,6 +66,6 @@ python -m unittest discover -s <directory> -p '*_test.py'
 <hr>
 basic config
 
-```
+``` python
 logging.basicConfig(filename='example.log',level=logging.DEBUG)
 ```
