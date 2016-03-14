@@ -72,5 +72,6 @@ logging.basicConfig(filename='example.log',level=logging.DEBUG)
 
 <hr>
 enocoding
-
+```python
 # -*- coding: utf-8 -*-
+```
