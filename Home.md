@@ -69,3 +69,8 @@ basic config
 ``` python
 logging.basicConfig(filename='example.log',level=logging.DEBUG)
 ```
+
+<hr>
+enocoding
+
+# -*- coding: utf-8 -*-
