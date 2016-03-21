@@ -7,4 +7,5 @@ boilerplate for fast deploying of flask application with ngnix and upstart
 
 USAGE:
 
-gun \<settings.yaml\> [ngrok]
+```gun <settings.yaml> [ngrok]
+```
