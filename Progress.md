@@ -9,3 +9,7 @@ cool prj
 <hr>
 * https://github.com/kiddick/draft/blob/master/javascript/javascript.md
 eee
+
+
+
+* [https://stackoverflow.com/q/82831](How to check whether a file exists using Python)
