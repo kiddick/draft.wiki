@@ -1,8 +1,3 @@
-```
-pip install -r /path/to/requirements.txt
-```
-
-
 List of videos related to python which I've ever watched
 --------------------------------------------------------
 
